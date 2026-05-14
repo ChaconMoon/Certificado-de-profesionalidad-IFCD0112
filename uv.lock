@@ -1,0 +1,8 @@
+version = 1
+revision = 3
+requires-python = ">=3.13"
+
+[[package]]
+name = "ifcd0112"
+version = "0.1.0"
+source = { virtual = "." }
