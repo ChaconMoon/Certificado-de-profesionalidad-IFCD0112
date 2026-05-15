@@ -10,5 +10,5 @@ class Screen:
         self.model = model
         self.dimensions = dimensions
 
-    def turn_in(self):
+    def turn_on(self):
         print("You turn in the screen")

@@ -19,7 +19,7 @@ class Computer:
         self.screen = screen
         self.tower = tower
 
-    def turn_in(self):
+    def turn_on(self):
         print("You turn in the computer")
 
     def turn_off(self):

@@ -15,9 +15,9 @@ if __name__ == "__main__":
 
     computer = Computer(keyboard, mouse, screen, tower, None)
 
-    computer.turn_in()
+    computer.turn_on()
 
-    computer.screen.turn_in()
+    computer.screen.turn_on()
 
     print(f"The model of the mouse is: {computer.mouse.model}")
 
