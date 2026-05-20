@@ -1,8 +1,12 @@
-from diskDrive import DiskDrive
-from keyboard import Keyboard
-from mouse import Mouse
-from screen import Screen
-from tower import Tower
+from manual.src.modules.MF0227_3.UF2404.Clases_Objetos.Project_1.diskDrive import (
+    DiskDrive,
+)
+from manual.src.modules.MF0227_3.UF2404.Clases_Objetos.Project_1.keyboard import (
+    Keyboard,
+)
+from manual.src.modules.MF0227_3.UF2404.Clases_Objetos.Project_1.mouse import Mouse
+from manual.src.modules.MF0227_3.UF2404.Clases_Objetos.Project_1.screen import Screen
+from manual.src.modules.MF0227_3.UF2404.Clases_Objetos.Project_1.tower import Tower
 
 
 class Computer:
