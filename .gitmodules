@@ -1,0 +1,12 @@
+[submodule "manual/src/extra/IFCD0112-Pi-hole"]
+	path = manual/src/extra/IFCD0112-Pi-hole
+	url = https://github.com/ChaconMoon/IFCD0112-Pi-hole
+[submodule "manual/src/extra/IFCD0112-Proyectos-en-IA"]
+	path = manual/src/extra/IFCD0112-Proyectos-en-IA
+	url = https://github.com/ChaconMoon/IFCD0112-Proyectos-en-IA
+[submodule "manual/src/modules/MF0227_3/UF2406/UA6/IFCD0112-Pytest"]
+	path = manual/src/modules/MF0227_3/UF2406/UA6/IFCD0112-Pytest
+	url = https://github.com/ChaconMoon/IFCD0112-Pytest
+[submodule "manual/src/modules/MF0227_3/UF2406/UA3/IFCD0112-Docker"]
+	path = manual/src/modules/MF0227_3/UF2406/UA3/IFCD0112-Docker
+	url = https://github.com/ChaconMoon/IFCD0112-Docker
